@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(161, 161, 185);
+}
+#from{
+    background-color: white;
+    width: 25%;
+    margin: 120px auto;
+    padding: 50px;
+    box-shadow: 10px 10px 5px rgb(70, 98, 99);
+    border-radius: 5px;
+}
+#btn{
+    color: white;
+    background-color: blue;
+    padding: 10px;
+    font-size: large;
+    border-radius: 10px;
+}
+
+@media sreen and (max-width:700px){
+    #form{
+        width: 65%;
+        padding: 40px;
+    }
+}
